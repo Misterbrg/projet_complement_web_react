@@ -3,6 +3,7 @@
 
 import { useState, useEffect } from 'react';
 import { getCharacter } from '../api';
+console.log("Ma fonction getCharacter est-elle chargée ?", getCharacter);
 
 // Calcul du modificateur D&D
 function getMod(value) {

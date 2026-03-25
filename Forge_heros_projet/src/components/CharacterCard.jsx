@@ -45,7 +45,7 @@ function CharacterCard({ character, onSelect }) {
           <span className="badge badge-gold">Niv. {character.level}</span>
           {character.healthPoints && (
             <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>
-              ❤️ {character.healthPoints} PV
+              {character.healthPoints} PV
             </span>
           )}
         </div>

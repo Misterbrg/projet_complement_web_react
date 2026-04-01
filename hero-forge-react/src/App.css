@@ -1,0 +1,380 @@
+/* ─── RESET & BASE ─────────────────────────────────────────── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+}
+
+/* ─── NAVBAR ────────────────────────────────────────────────── */
+.navbar {
+  background-color: #1a1a2e;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-brand {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-links button {
+  background: none;
+  border: 2px solid transparent;
+  color: white;
+  padding: 0.4rem 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.nav-links button:hover,
+.nav-links button.active {
+  border-color: #e2b04a;
+  color: #e2b04a;
+}
+
+/* ─── CONTENU PRINCIPAL ─────────────────────────────────────── */
+.main-content {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+h1 {
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+  color: #1a1a2e;
+}
+
+h2 {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  color: #1a1a2e;
+}
+
+/* ─── FILTRES ───────────────────────────────────────────────── */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  align-items: center;
+}
+
+.filters input,
+.filters select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+.filters button {
+  padding: 0.5rem 1rem;
+  background-color: #1a1a2e;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.filters button:hover {
+  background-color: #2e2e5e;
+}
+
+.filter-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+/* ─── GRILLE DE CARTES ──────────────────────────────────────── */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.25rem;
+}
+
+/* ─── CARTE PERSONNAGE ──────────────────────────────────────── */
+.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.card-avatar {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  background-color: #ddd;
+}
+
+.card-body {
+  padding: 0.75rem;
+}
+
+.card-name {
+  font-size: 1rem;
+  font-weight: bold;
+  margin-bottom: 0.4rem;
+}
+
+.card-info {
+  font-size: 0.85rem;
+  color: #555;
+  margin-bottom: 0.2rem;
+}
+
+.card-level {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #e2b04a;
+}
+
+/* ─── CARTE GROUPE ──────────────────────────────────────────── */
+.party-card .card-body {
+  padding: 1rem;
+}
+
+.party-slots {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.badge-available {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.badge-full {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+/* ─── PAGE DÉTAIL ───────────────────────────────────────────── */
+.detail-page {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.btn-back {
+  background: none;
+  border: none;
+  color: #1a1a2e;
+  cursor: pointer;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  padding: 0;
+  text-decoration: underline;
+}
+
+.btn-back:hover {
+  color: #e2b04a;
+}
+
+.detail-header {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.detail-avatar {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  background-color: #ddd;
+}
+
+.detail-info h1 {
+  margin-bottom: 0.75rem;
+}
+
+.detail-info p {
+  margin-bottom: 0.4rem;
+  font-size: 0.95rem;
+}
+
+.detail-section {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 1.5rem;
+}
+
+/* ─── BARRES DE STATS ───────────────────────────────────────── */
+.stats-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.stat-bar {
+  width: 100%;
+}
+
+.stat-bar-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+  font-weight: bold;
+}
+
+.stat-bar-track {
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  height: 12px;
+  overflow: hidden;
+}
+
+.stat-bar-fill {
+  background-color: #e2b04a;
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+
+/* ─── COMPÉTENCES ───────────────────────────────────────────── */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill-badge {
+  background-color: #1a1a2e;
+  color: white;
+  padding: 0.3rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.85rem;
+}
+
+.skill-badge small {
+  opacity: 0.7;
+  margin-left: 0.3rem;
+}
+
+/* ─── GROUPES DANS DÉTAIL PERSONNAGE ────────────────────────── */
+.parties-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.party-chip {
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+
+.party-chip:hover {
+  background-color: #e2b04a;
+  border-color: #e2b04a;
+  color: white;
+}
+
+/* ─── MEMBRES DANS DÉTAIL GROUPE ────────────────────────────── */
+.members-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.member-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.member-card:hover {
+  background-color: #f9f9f9;
+  border-color: #e2b04a;
+}
+
+.member-avatar {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 50%;
+  background-color: #ddd;
+}
+
+.member-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-size: 0.9rem;
+}
+
+.member-info strong {
+  font-size: 1rem;
+}
+
+/* ─── ÉTATS LOADING / ERREUR ────────────────────────────────── */
+.loading {
+  text-align: center;
+  padding: 3rem;
+  color: #888;
+  font-size: 1.1rem;
+}
+
+.error {
+  text-align: center;
+  padding: 3rem;
+  color: #c0392b;
+  font-size: 1.1rem;
+}
